@@ -55,7 +55,7 @@ public class Main {
             System.out.println("4. \uD83D\uDCB0 Поторговаться");
             System.out.println("5. 🎒 Открыть инвентарь");
             System.out.println("0. Выйти из игры");
-            System.out.println(">");
+            System.out.print(">");
 
             int choice = scanner.nextInt();
 
