@@ -48,7 +48,7 @@ public class Main {
                 npc.printInfo();
             }
 
-            System.out.println("Выберите действие:");
+            System.out.println("Выберите действие: ");
             System.out.println("1. Посетить аудиенцию (+10 к влиянию, -15 к энергии)");
             System.out.println("2. Собрать налоги (+20 золота, -15 к энергии)");
             System.out.println("3. Отдохнуть (+30 к энергии)");
