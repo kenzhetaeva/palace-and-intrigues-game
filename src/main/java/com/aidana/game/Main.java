@@ -32,6 +32,7 @@ public class Main {
         palaceNPCs.add(new GuardNPC("Чхве Джин Сан", 100));
         palaceNPCs.add(new GuardNPC("Хан Джи Сон", 0));
         palaceNPCs.add(new SecretAgentNPC("Со Чан Бин", 60));
+        palaceNPCs.add(new SecretAgentNPC("Ким Сын Мин", 60));
         palaceNPCs.add(merchantNPC);
 
         List<Tradeable> tradeables = new ArrayList<>();
